@@ -66,6 +66,47 @@
             </svg>
             <span>Twitter</span>
         </button>
+
+        <button class="activebutton2">
+            <span class="span-mother">
+                <span>B</span>
+                <span>u</span>
+                <span>t</span>
+                <span>t</span>
+                <span>o</span>
+                <span>n</span>
+            </span>
+            <span class="span-mother2">
+                <span>B</span>
+                <span>u</span>
+                <span>t</span>
+                <span>t</span>
+                <span>o</span>
+                <span>n</span>
+            </span>
+        </button>
+        
+        <button class="activebutton3">
+            <span>Continue</span>
+            <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="none"
+                viewBox="0 0 74 74"
+                height="34"
+                width="34"
+            >
+                <circle stroke-width="3" stroke="black" r="35.5" cy="37" cx="37"></circle>
+                <path
+                fill="black"
+                d="M25 35.5C24.1716 35.5 23.5 36.1716 23.5 37C23.5 37.8284 24.1716 38.5 25 38.5V35.5ZM49.0607 38.0607C49.6464 37.4749 49.6464 36.5251 49.0607 35.9393L39.5147 26.3934C38.9289 25.8076 37.9792 25.8076 37.3934 26.3934C36.8076 26.9792 36.8076 27.9289 37.3934 28.5147L45.8787 37L37.3934 45.4853C36.8076 46.0711 36.8076 47.0208 37.3934 47.6066C37.9792 48.1924 38.9289 48.1924 39.5147 47.6066L49.0607 38.0607ZM25 38.5L48 38.5V35.5L25 35.5V38.5Z"
+                ></path>
+            </svg>
+        </button>
+        
+        <button class="activebutton4">
+            <span class="gradient-text">Simple text</span>
+        </button>
+
     </div>
   </div>
 </template>
@@ -203,7 +244,7 @@ import { StarFilled } from '@element-plus/icons-vue'
   text-decoration: none;
   cursor: pointer;
   border: 1px solid rgb(40, 144, 241);
-  border-radius: 25px;
+  border-radius: 8px;
   outline: none;
   overflow: hidden;
   color: rgb(40, 144, 241);
@@ -245,5 +286,211 @@ import { StarFilled } from '@element-plus/icons-vue'
 .activebutton1:hover::before {
   box-shadow: inset 0 0 0 10em rgb(40, 144, 241);
 }
- 
+
+
+
+/* From Uiverse.io by KINGFRESS */ 
+.activebutton2 {
+  font-weight: bold;
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  width: 100px;
+  height: 40px;
+  border: none;
+  background-color: #3653f8;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.activebutton2 .span-mother {
+  display: flex;
+  overflow: hidden;
+}
+
+.activebutton2:hover .span-mother {
+  position: absolute;
+}
+
+.activebutton2:hover .span-mother span {
+  transform: translateY(1.2em);
+}
+
+.activebutton2 .span-mother span:nth-child(1) {
+  transition: 0.2s;
+}
+
+.activebutton2 .span-mother span:nth-child(2) {
+  transition: 0.3s;
+}
+
+.activebutton2 .span-mother span:nth-child(3) {
+  transition: 0.4s;
+}
+
+.activebutton2 .span-mother span:nth-child(4) {
+  transition: 0.5s;
+}
+
+.activebutton2 .span-mother span:nth-child(5) {
+  transition: 0.6s;
+}
+
+.activebutton2 .span-mother span:nth-child(6) {
+  transition: 0.7s;
+}
+
+.activebutton2 .span-mother2 {
+  display: flex;
+  position: absolute;
+  overflow: hidden;
+}
+
+.activebutton2 .span-mother2 span {
+  transform: translateY(-1.2em);
+}
+
+.activebutton2:hover .span-mother2 span {
+  transform: translateY(0);
+}
+
+.activebutton2 .span-mother2 span {
+  transition: 0.2s;
+}
+
+.activebutton2 .span-mother2 span:nth-child(2) {
+  transition: 0.3s;
+}
+
+.activebutton2 .span-mother2 span:nth-child(3) {
+  transition: 0.4s;
+}
+
+.activebutton2 .span-mother2 span:nth-child(4) {
+  transition: 0.5s;
+}
+
+.activebutton2 .span-mother2 span:nth-child(5) {
+  transition: 0.6s;
+}
+
+.activebutton2 .span-mother2 span:nth-child(6) {
+  transition: 0.7s;
+}
+.activeButton {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+/* From Uiverse.io by alexmaracinaru */ 
+.activebutton3 {
+  cursor: pointer;
+  font-weight: 700;
+  transition: all 0.2s;
+  padding: 10px 20px;
+  border-radius: 100px;
+  background: #cfef00;
+  border: 1px solid transparent;
+  display: flex;
+  align-items: center;
+  font-size: 15px;
+}
+
+.activebutton3:hover {
+  background: #c4e201;
+}
+
+.activebutton3 > svg {
+  width: 34px;
+  margin-left: 10px;
+  transition: transform 0.3s ease-in-out;
+}
+
+.activebutton3:hover svg {
+  transform: translateX(5px);
+}
+
+.activebutton3:active {
+  transform: scale(0.95);
+}
+
+
+
+/* From Uiverse.io by M4rco592 */ 
+.activebutton4 {
+  position: relative;
+  padding: 16px 32px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  border-radius: 50px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+  .gradient-text {
+    z-index: 99;
+    }
+}
+
+.activebutton4:hover {
+  transform: scale(1.03);
+}
+
+.activebutton4::before {
+  content: "";
+  position: absolute;
+  top: -50%;
+  left: -50%;
+  width: 200%;
+  height: 200%;
+  background: conic-gradient(
+    from 0deg,
+    #ff6b6b,
+    #4ecdc4,
+    #45b7d1,
+    #96ceb4,
+    #feca57,
+    #ff9ff3,
+    #ff6b6b
+  );
+  z-index: 1;
+  filter: blur(10px);
+  transform: rotate(0deg);
+  transition: transform 1.5s ease-in-out;
+}
+
+.activebutton4:hover::before {
+  transform: rotate(180deg);
+}
+
+.activebutton4::after {
+  content: "";
+  position: absolute;
+  inset: 3px;
+  background: black;
+  border-radius: 47px;
+  z-index: -1;
+  filter: blur(5px);
+}
+
+
+
+.activebutton4:hover .gradient-text {
+  animation: hue-rotating 2s linear infinite;
+}
+
+.activebutton4:active {
+  transform: scale(0.99);
+}
+
+@keyframes hue-rotating {
+  to {
+    filter: hue-rotate(360deg);
+  }
+}
+
 </style>
