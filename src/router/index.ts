@@ -22,8 +22,23 @@ const routes = [
         component: () => import('../views/Button.vue')
       },
       {
+        path: 'CheckBox',
+        name: 'CheckBox',
+        component: () => import('../views/checkBox.vue')
+      },
+      {
+        path: 'fontStyle',
+        name: 'fontStyle',
+        component: () => import('../views/fontStyle.vue')
+      },
+      {
+        path: 'loading',
+        name: 'loading',
+        component: () => import('../views/loading.vue')
+      },
+      {
         path: '',
-        redirect: 'fontBox' // 默认显示fontBox页面
+        redirect: '/home/fontBox' // home默认显示fontBox页面
       }
     ]
   },

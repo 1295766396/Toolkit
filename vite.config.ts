@@ -18,7 +18,31 @@ export default defineConfig({
     Components({
       resolvers: [ElementPlusResolver()],
     }),
+    {
+      name: 'add-script-defer',
+      transformIndexHtml: {
+        order: 'post',
+        handler(html) {
+          return html.replace(
+            /(<script\s+type="module"\s+crossorigin\s+src="[^"]+")(><\/script>)/g,
+            '$1 defer$2'
+          );
+        }
+      }
+    }
   ],
+  build: {
+    modulePreload: {
+      polyfill: false
+    },
+    rollupOptions: {
+      output: {
+        entryFileNames: 'assets/[name]-[hash].js',
+        chunkFileNames: 'assets/[name]-[hash].js',
+        assetFileNames: 'assets/[name]-[hash].[ext]'
+      }
+    }
+  },
   resolve: {
     alias: {
       '@': fileURLToPath(new URL('./src', import.meta.url))

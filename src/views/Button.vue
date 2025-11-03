@@ -57,6 +57,25 @@
         <div class="button grad-18">渐变色按钮</div>
     </div>
     <el-divider>
+      阴影效果
+    </el-divider>
+    <div class="shadowButton">
+      <div class="button shadow-1">阴影按钮</div>
+      <div class="button shadow-2">阴影按钮</div>
+      <div class="button shadow-3">阴影按钮</div>
+      <div class="button shadow-4">阴影按钮</div>
+      <div class="button shadow-5">阴影按钮</div>
+      <div class="button shadow-6">阴影按钮</div>
+      <div class="button shadow-7">阴影按钮</div>
+      <div class="button shadow-8">阴影按钮</div>
+      <div class="button shadow-9">阴影按钮</div>
+      <div class="button shadow-10">阴影按钮</div>
+      <div class="button shadow-11">阴影按钮</div>
+      <div class="button shadow-12">阴影按钮</div>
+      <div class="button shadow-13">阴影按钮</div>
+      <div class="button shadow-14">阴影按钮</div>
+    </div>
+    <el-divider>
       动画效果
     </el-divider>
     <div class="activeButton">
@@ -107,6 +126,45 @@
             <span class="gradient-text">Simple text</span>
         </button>
 
+        <button class="activebutton5">Login</button>
+
+        <div class="activebutton6" data-tooltip="Size: 20Mb">
+          <div class="button-wrapper">
+            <div class="text">
+              Download
+            </div>
+            <span class="icon">
+              <svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" role="img" width="2em" height="2em" preserveAspectRatio="xMidYMid meet" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15V3m0 12l-4-4m4 4l4-4M2 17l.621 2.485A2 2 0 0 0 4.561 21h14.878a2 2 0 0 0 1.94-1.515L22 17"></path></svg>
+            </span>
+          </div>
+        </div>
+        <div class="activebutton7"> 
+           Pick up!
+        </div>
+
+        
+        <div class="activebutton8">Get early access</div>
+
+        
+        <button class="activebutton9">
+          <div class="svg-wrapper-1">
+            <div class="svg-wrapper">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                width="30"
+                height="30"
+                class="icon"
+              >
+                <path
+                  d="M22,15.04C22,17.23 20.24,19 18.07,19H5.93C3.76,19 2,17.23 2,15.04C2,13.07 3.43,11.44 5.31,11.14C5.28,11 5.27,10.86 5.27,10.71C5.27,9.33 6.38,8.2 7.76,8.2C8.37,8.2 8.94,8.43 9.37,8.8C10.14,7.05 11.13,5.44 13.91,5.44C17.28,5.44 18.87,8.06 18.87,10.83C18.87,10.94 18.87,11.06 18.86,11.17C20.65,11.54 22,13.13 22,15.04Z"
+                ></path>
+              </svg>
+            </div>
+          </div>
+          <span>Save</span>
+        </button>
+
     </div>
   </div>
 </template>
@@ -124,6 +182,26 @@ import { StarFilled } from '@element-plus/icons-vue'
   flex-wrap: wrap;
   gap: 10px;
 }
+.shadowButton{
+  display: flex;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+/* 阴影按钮样式 */
+.shadowButton .shadow-1 { box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2); background-color: white; color: #333; }
+.shadowButton .shadow-2 { box-shadow: 0 4px 10px rgba(0, 0, 0, 0.25); background-color: white; color: #333; }
+.shadowButton .shadow-3 { box-shadow: 0 6px 15px rgba(0, 0, 0, 0.3); background-color: white; color: #333; }
+.shadowButton .shadow-4 { box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35); background-color: white; color: #333; }
+.shadowButton .shadow-5 { box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4); background-color: white; color: #333; }
+.shadowButton .shadow-6 { box-shadow: 0 0 15px rgba(76, 175, 80, 0.4); background-color: #4caf50; color: white; }
+.shadowButton .shadow-7 { box-shadow: 0 0 15px rgba(255, 193, 7, 0.4); background-color: #ffc107; color: #333; }
+.shadowButton .shadow-8 { box-shadow: 0 0 15px rgba(255, 99, 71, 0.4); background-color: #ff6347; color: white; }
+.shadowButton .shadow-9 { box-shadow: 0 0 15px rgba(52, 152, 219, 0.4); background-color: #3498db; color: white; }
+.shadowButton .shadow-10 { box-shadow: 0 0 15px rgba(155, 89, 182, 0.4); background-color: #9b59b6; color: white; }
+.shadowButton .shadow-11 { box-shadow: 3px 3px 0 rgba(0, 0, 0, 0.3); background-color: white; color: #333; }
+.shadowButton .shadow-12 { box-shadow: -3px 3px 0 rgba(0, 0, 0, 0.3); background-color: white; color: #333; }
+.shadowButton .shadow-13 { box-shadow: inset 0 0 10px rgba(0, 0, 0, 0.2); background-color: white; color: #333; }
+.shadowButton .shadow-14 { box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1), 0 10px 25px rgba(0, 0, 0, 0.1); background-color: white; color: #333; }
 .button {
   padding: 8px 16px;
   border-radius: 4px;
@@ -131,99 +209,118 @@ import { StarFilled } from '@element-plus/icons-vue'
   text-align: center;
   min-width: 60px;
   transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
 }
 /* fullBox 纯色按钮 */
-.fullBox .btn-1 { background-color: #ff6b6b; color: white; }
-.fullBox .btn-2 { background-color: #4ecdc4; color: white; }
-.fullBox .btn-3 { background-color: #45b7d1; color: white; }
-.fullBox .btn-4 { background-color: #96ceb4; color: #2d3436; }
-.fullBox .btn-5 { background-color: #ffeaa7; color: #2d3436; }
-.fullBox .btn-6 { background-color: #dda0dd; color: white; }
-.fullBox .btn-7 { background-color: #98d8c8; color: #2d3436; }
-.fullBox .btn-8 { background-color: #f7dc6f; color: #2d3436; }
-.fullBox .btn-9 { background-color: #bb8fce; color: white; }
-.fullBox .btn-10 { background-color: #85c1e9; color: #2d3436; }
-.fullBox .btn-11 { background-color: #f8b500; color: white; }
-.fullBox .btn-12 { background-color: #6c5ce7; color: white; }
-.fullBox .btn-13 { background-color: #00b894; color: white; }
-.fullBox .btn-14 { background-color: #fdcb6e; color: #2d3436; }
-.fullBox .btn-15 { background-color: #e17055; color: white; }
-.fullBox .btn-16 { background-color: #00cec9; color: white; }
-.fullBox .btn-17 { background-color: #ff7675; color: white; }
-.fullBox .btn-18 { background-color: #a29bfe; color: white; }
+.fullBox .btn-1 { background-color: #ff6b6b; color: white; box-shadow: 0 4px 8px rgba(255, 107, 107, 0.3); }
+.fullBox .btn-2 { background-color: #4ecdc4; color: white; box-shadow: 0 4px 8px rgba(78, 205, 196, 0.3); }
+.fullBox .btn-3 { background-color: #45b7d1; color: white; box-shadow: 0 4px 8px rgba(69, 183, 209, 0.3); }
+.fullBox .btn-4 { background-color: #96ceb4; color: #2d3436; box-shadow: 0 4px 8px rgba(150, 206, 180, 0.3); }
+.fullBox .btn-5 { background-color: #ffeaa7; color: #2d3436; box-shadow: 0 4px 8px rgba(255, 234, 167, 0.3); }
+.fullBox .btn-6 { background-color: #dda0dd; color: white; box-shadow: 0 4px 8px rgba(221, 160, 221, 0.3); }
+.fullBox .btn-7 { background-color: #98d8c8; color: #2d3436; box-shadow: 0 4px 8px rgba(152, 216, 200, 0.3); }
+.fullBox .btn-8 { background-color: #f7dc6f; color: #2d3436; box-shadow: 0 4px 8px rgba(247, 220, 111, 0.3); }
+.fullBox .btn-9 { background-color: #bb8fce; color: white; box-shadow: 0 4px 8px rgba(187, 143, 206, 0.3); }
+.fullBox .btn-10 { background-color: #85c1e9; color: #2d3436; box-shadow: 0 4px 8px rgba(133, 193, 233, 0.3); }
+.fullBox .btn-11 { background-color: #f8b500; color: white; box-shadow: 0 4px 8px rgba(248, 181, 0, 0.3); }
+.fullBox .btn-12 { background-color: #6c5ce7; color: white; box-shadow: 0 4px 8px rgba(108, 92, 231, 0.3); }
+.fullBox .btn-13 { background-color: #00b894; color: white; box-shadow: 0 4px 8px rgba(0, 184, 148, 0.3); }
+.fullBox .btn-14 { background-color: #fdcb6e; color: #2d3436; box-shadow: 0 4px 8px rgba(253, 203, 110, 0.3); }
+.fullBox .btn-15 { background-color: #e17055; color: white; box-shadow: 0 4px 8px rgba(225, 112, 85, 0.3); }
+.fullBox .btn-16 { background-color: #00cec9; color: white; box-shadow: 0 4px 8px rgba(0, 206, 201, 0.3); }
+.fullBox .btn-17 { background-color: #ff7675; color: white; box-shadow: 0 4px 8px rgba(255, 118, 117, 0.3); }
+.fullBox .btn-18 { background-color: #a29bfe; color: white; box-shadow: 0 4px 8px rgba(162, 155, 254, 0.3); }
 
 /* colorChange 渐变色按钮 */
 .colorChange .grad-1 {
   background: linear-gradient(45deg, #ff6b6b, #ee5a24);
   color: white;
+  box-shadow: 0 6px 12px rgba(255, 107, 107, 0.4);
 }
 .colorChange .grad-2 {
   background: linear-gradient(45deg, #4ecdc4, #26de81);
   color: white;
+  box-shadow: 0 6px 12px rgba(78, 205, 196, 0.4);
 }
 .colorChange .grad-3 {
   background: linear-gradient(45deg, #45b7d1, #0984e3);
   color: white;
+  box-shadow: 0 6px 12px rgba(69, 183, 209, 0.4);
 }
 .colorChange .grad-4 {
   background: linear-gradient(45deg, #96ceb4, #55efc4);
   color: #2d3436;
+  box-shadow: 0 6px 12px rgba(150, 206, 180, 0.4);
 }
 .colorChange .grad-5 {
   background: linear-gradient(45deg, #ffeaa7, #fdcb6e);
   color: #2d3436;
+  box-shadow: 0 6px 12px rgba(255, 234, 167, 0.4);
 }
 .colorChange .grad-6 {
   background: linear-gradient(45deg, #dda0dd, #e84393);
   color: white;
+  box-shadow: 0 6px 12px rgba(221, 160, 221, 0.4);
 }
 .colorChange .grad-7 {
   background: linear-gradient(45deg, #98d8c8, #00b894);
   color: #2d3436;
+  box-shadow: 0 6px 12px rgba(152, 216, 200, 0.4);
 }
 .colorChange .grad-8 {
   background: linear-gradient(45deg, #f7dc6f, #f39c12);
   color: #2d3436;
+  box-shadow: 0 6px 12px rgba(247, 220, 111, 0.4);
 }
 .colorChange .grad-9 {
   background: linear-gradient(45deg, #bb8fce, #8e44ad);
   color: white;
+  box-shadow: 0 6px 12px rgba(187, 143, 206, 0.4);
 }
 .colorChange .grad-10 {
   background: linear-gradient(45deg, #85c1e9, #3498db);
   color: #2d3436;
+  box-shadow: 0 6px 12px rgba(133, 193, 233, 0.4);
 }
 .colorChange .grad-11 {
   background: linear-gradient(45deg, #f8b500, #e67e22);
   color: white;
+  box-shadow: 0 6px 12px rgba(248, 181, 0, 0.4);
 }
 .colorChange .grad-12 {
   background: linear-gradient(45deg, #6c5ce7, #a29bfe);
   color: white;
+  box-shadow: 0 6px 12px rgba(108, 92, 231, 0.4);
 }
 .colorChange .grad-13 {
   background: linear-gradient(45deg, #00b894, #00cec9);
   color: white;
+  box-shadow: 0 6px 12px rgba(0, 184, 148, 0.4);
 }
 .colorChange .grad-14 {
   background: linear-gradient(45deg, #fdcb6e, #feca57);
   color: #2d3436;
+  box-shadow: 0 6px 12px rgba(253, 203, 110, 0.4);
 }
 .colorChange .grad-15 {
   background: linear-gradient(45deg, #e17055, #ff7675);
   color: white;
+  box-shadow: 0 6px 12px rgba(225, 112, 85, 0.4);
 }
 .colorChange .grad-16 {
   background: linear-gradient(45deg, #00cec9, #74b9ff);
   color: white;
+  box-shadow: 0 6px 12px rgba(0, 206, 201, 0.4);
 }
 .colorChange .grad-17 {
   background: linear-gradient(45deg, #ff7675, #d63031);
   color: white;
+  box-shadow: 0 6px 12px rgba(255, 118, 117, 0.4);
 }
 .colorChange .grad-18 {
   background: linear-gradient(45deg, #a29bfe, #6c5ce7);
   color: white;
+  box-shadow: 0 6px 12px rgba(162, 155, 254, 0.4);
 }
 
 /* 按钮悬停效果 */
@@ -382,9 +479,27 @@ import { StarFilled } from '@element-plus/icons-vue'
     display: flex;
     align-items: center;
     justify-content: space-evenly;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+/* ElementUI 按钮添加阴影 */
+.ELButton .el-button {
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
 }
 
-/* From Uiverse.io by alexmaracinaru */ 
+.ELButton .el-button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.ELButton .el-button--primary { box-shadow: 0 2px 4px rgba(64, 158, 255, 0.3); }
+.ELButton .el-button--success { box-shadow: 0 2px 4px rgba(103, 194, 58, 0.3); }
+.ELButton .el-button--info { box-shadow: 0 2px 4px rgba(144, 147, 153, 0.3); }
+.ELButton .el-button--warning { box-shadow: 0 2px 4px rgba(230, 162, 60, 0.3); }
+.ELButton .el-button--danger { box-shadow: 0 2px 4px rgba(245, 108, 108, 0.3); }
+
+
 .activebutton3 {
   cursor: pointer;
   font-weight: 700;
@@ -421,7 +536,8 @@ import { StarFilled } from '@element-plus/icons-vue'
 /* From Uiverse.io by M4rco592 */ 
 .activebutton4 {
   position: relative;
-  padding: 16px 32px;
+  width: 120px;
+  height: 50px;
   font-size: 18px;
   font-weight: bold;
   color: white;
@@ -432,7 +548,12 @@ import { StarFilled } from '@element-plus/icons-vue'
   overflow: hidden;
   transition: transform 0.2s ease;
   .gradient-text {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
     z-index: 99;
+    white-space: nowrap;
     }
 }
 
@@ -491,6 +612,294 @@ import { StarFilled } from '@element-plus/icons-vue'
   to {
     filter: hue-rotate(360deg);
   }
+}
+
+
+
+.activebutton5 {
+  font: inherit;
+  background-color: #f0f0f0;
+  border: 0;
+  color: #242424;
+  border-radius: 0.5em;
+  font-size: 1.35rem;
+  padding: 0.375em 1em;
+  font-weight: 600;
+  text-shadow: 0 0.0625em 0 #fff;
+  box-shadow: inset 0 0.0625em 0 0 #f4f4f4, 0 0.0625em 0 0 #efefef,
+    0 0.125em 0 0 #ececec, 0 0.25em 0 0 #e0e0e0, 0 0.3125em 0 0 #dedede,
+    0 0.375em 0 0 #dcdcdc, 0 0.425em 0 0 #cacaca, 0 0.425em 0.5em 0 #cecece;
+  transition: 0.15s ease;
+  cursor: pointer;
+}
+.activebutton5:active {
+  translate: 0 0.225em;
+  box-shadow: inset 0 0.03em 0 0 #f4f4f4, 0 0.03em 0 0 #efefef,
+    0 0.0625em 0 0 #ececec, 0 0.125em 0 0 #e0e0e0, 0 0.125em 0 0 #dedede,
+    0 0.2em 0 0 #dcdcdc, 0 0.225em 0 0 #cacaca, 0 0.225em 0.375em 0 #cecece;
+}
+
+
+.activebutton6 {
+  --width: 100px;
+  --height: 35px;
+  --tooltip-height: 35px;
+  --tooltip-width: 90px;
+  --gap-between-tooltip-to-button: 18px;
+  --button-color: #1163ff;
+  --tooltip-color: #fff;
+  width: var(--width);
+  height: var(--height);
+  background: var(--button-color);
+  position: relative;
+  text-align: center;
+  border-radius: 0.45em;
+  font-family: "Arial";
+  transition: background 0.3s;
+  .text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .button-wrapper,.text,.icon {
+    overflow: hidden;
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    color: #fff;
+  }
+
+  .text {
+    top: 0
+  }
+
+  .text,.icon {
+    transition: top 0.5s;
+  }
+
+  .icon {
+    color: #fff;
+    top: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .icon svg {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+.activebutton6::before {
+  position: absolute;
+  content: attr(data-tooltip);
+  width: var(--tooltip-width);
+  height: var(--tooltip-height);
+  background-color: #ccc;
+  font-size: 0.9rem;
+  color: #111;
+  border-radius: .25em;
+  line-height: var(--tooltip-height);
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button) + 10px);
+  left: calc(50% - var(--tooltip-width) / 2);
+}
+
+.activebutton6::after {
+  position: absolute;
+  content: '';
+  width: 0;
+  height: 0;
+  border: 10px solid transparent;
+  border-top-color: #ccc;
+  left: calc(50% - 10px);
+  bottom: calc(100% + var(--gap-between-tooltip-to-button) - 10px);
+}
+
+.activebutton6::after,.activebutton6::before {
+  opacity: 0;
+  visibility: hidden;
+  transition: all 0.5s;
+}
+
+
+
+.activebutton6:hover {
+  background: #6c18ff;
+}
+
+.activebutton6:hover .text {
+  top: -100%;
+}
+
+.activebutton6:hover .icon {
+  top: 0;
+}
+
+.activebutton6:hover:before,.activebutton6:hover:after {
+  opacity: 1;
+  visibility: visible;
+}
+
+.activebutton6:hover:after {
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button) - 20px);
+}
+
+.activebutton6:hover:before {
+  bottom: calc(var(--height) + var(--gap-between-tooltip-to-button));
+}
+
+
+
+.activebutton7 {
+ width: 9em;
+ height: 3em;
+ border-radius: 30em;
+ font-size: 15px;
+ font-family: inherit;
+ border: none;
+ position: relative;
+ overflow: hidden;
+ z-index: 1;
+ box-shadow: 6px 6px 12px #c5c5c5,-6px -6px 12px #ffffff;
+ line-height: 3rem;
+}
+
+.activebutton7::before {
+ content: '';
+ width: 0;
+ height: 3em;
+ border-radius: 30em;
+ position: absolute;
+ top: 0;
+ left: 0;
+ background-image: linear-gradient(to right, #0fd850 0%, #f9f047 100%);
+ transition: .5s ease;
+ display: block;
+ z-index: -1;
+}
+
+.activebutton7:hover::before {
+ width: 9em;
+}
+
+
+/* From Uiverse.io by neerajbaniwal */ 
+.activebutton8 {
+  padding: 12px 48px;
+  color: #fff;
+  background: linear-gradient(to right, #9f9f9f 0, #fff 10%, #868686 20%);
+  background-position: 0;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: shine 3s infinite linear;
+  animation-fill-mode: forwards;
+  -webkit-text-size-adjust: none;
+  font-weight: 600;
+  font-size: 16px;
+  text-decoration: none;
+  white-space: nowrap;
+  font-family: "Poppins", sans-serif;
+}
+@-moz-keyframes shine {
+  0% {
+    background-position: 0;
+  }
+  60% {
+    background-position: 180px;
+  }
+  100% {
+    background-position: 180px;
+  }
+}
+@-webkit-keyframes shine {
+  0% {
+    background-position: 0;
+  }
+  60% {
+    background-position: 180px;
+  }
+  100% {
+    background-position: 180px;
+  }
+}
+@-o-keyframes shine {
+  0% {
+    background-position: 0;
+  }
+  60% {
+    background-position: 180px;
+  }
+  100% {
+    background-position: 180px;
+  }
+}
+@keyframes shine {
+  0% {
+    background-position: 0;
+  }
+  60% {
+    background-position: 180px;
+  }
+  100% {
+    background-position: 180px;
+  }
+}
+
+
+
+
+.activebutton9 {
+  font-family: inherit;
+  font-size: 20px;
+  background: #212121;
+  color: white;
+  fill: rgb(155, 153, 153);
+  padding: 0.7em 1em;
+  padding-left: 0.9em;
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  border: none;
+  border-radius: 15px;
+  font-weight: 1000;
+}
+
+.activebutton9 span {
+  display: block;
+  margin-left: 0.3em;
+  transition: all 0.3s ease-in-out;
+}
+
+.activebutton9 svg {
+  display: block;
+  transform-origin: center center;
+  transition: transform 0.3s ease-in-out;
+}
+
+.activebutton9:hover {
+  background: #000;
+}
+
+.activebutton9:hover .svg-wrapper {
+  transform: scale(1.25);
+  transition: 0.5s linear;
+}
+
+.activebutton9:hover svg {
+  transform: translateX(1.2em) scale(1.1);
+  fill: #fff;
+}
+
+.activebutton9:hover span {
+  opacity: 0;
+  transition: 0.5s linear;
+}
+
+.activebutton9:active {
+  transform: scale(0.95);
 }
 
 </style>

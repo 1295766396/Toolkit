@@ -19,11 +19,14 @@ import { Menu } from '@element-plus/icons-vue';
               </template>
               <el-menu-item-group>
                 <el-menu-item index="1-1" @click="$router.push('/home/fontBox')">字体库</el-menu-item>
-              <el-menu-item index="1-2" @click="$router.push('/home/Button')"> Button</el-menu-item>
+                <el-menu-item index="1-4" @click="$router.push('/home/fontStyle')">字体样式</el-menu-item>
+                <el-menu-item index="1-2" @click="$router.push('/home/Button')">Button</el-menu-item>
+                <el-menu-item index="1-3" @click="$router.push('/home/checkBox')">CheckBox</el-menu-item>
+                <el-menu-item index="1-5" @click="$router.push('/home/loading')">loading</el-menu-item>
               </el-menu-item-group>
-              <el-sub-menu index="1-3">
+              <el-sub-menu index="1-7">
                 <template #title><span>item four</span></template>
-                <el-menu-item index="1-3-1">item one</el-menu-item>
+                <el-menu-item index="1-7-1">item one</el-menu-item>
               </el-sub-menu>
             </el-sub-menu>
           </el-menu>
@@ -67,7 +70,7 @@ import { Menu } from '@element-plus/icons-vue';
   line-height: normal;
   font-size: 16px;
   overflow-y: auto;
-  padding: 20px 20px 120px  20px !important;
+  padding: 40px 40px 120px  40px !important;
   overflow: auto;
 }
 </style>
